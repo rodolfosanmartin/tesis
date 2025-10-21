@@ -1,0 +1,26 @@
+# Configuración del Proyecto
+
+project:
+  name: "Proyecto de Tesis"
+  version: "0.1.0"
+  author: "Rodolfo San Martin"
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  models: "models"
+  logs: "logs"
+
+model:
+  random_state: 42
+  test_size: 0.2
+  validation_size: 0.1
+
+training:
+  batch_size: 32
+  epochs: 100
+  learning_rate: 0.001
+
+mlflow:
+  experiment_name: "tesis_experiment"
+  tracking_uri: "mlruns"

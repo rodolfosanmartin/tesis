@@ -1,11 +1,44 @@
-# Entorno de Machine Learning en Python
+# Proyecto de Tesis - Machine Learning
 
-Este proyecto incluye un conjunto curado de paquetes para trabajar con modelos de machine learning clásicos y de deep learning en Python. El repositorio está listo para crear un entorno virtual con `pip` o un ambiente de Conda basado en el archivo `environment.yml`.
+Proyecto de investigación en Machine Learning con un entorno completo y organizado para desarrollo, experimentación y análisis de modelos.
 
-## Estructura
+## Características
 
-- `requirements.txt`: lista de paquetes con versiones fijas para instalar vía `pip`.
-- `environment.yml`: definición de un ambiente Conda (`ml-env`) con todas las dependencias.
+- Entorno Python 3.11 con más de 50 paquetes de ML/DL
+- Estructura de proyecto profesional y escalable
+- Notebooks de ejemplo para comenzar rápidamente
+- Configuración automatizada con Makefile
+- Control de versiones con Git
+
+## Estructura del Proyecto
+
+```
+TESIS/
+├── config/           # Configuraciones
+├── data/            # Datos (raw, processed, external)
+├── docs/            # Documentación
+├── models/          # Modelos entrenados
+├── notebooks/       # Jupyter notebooks
+├── src/             # Código fuente
+└── tests/           # Tests
+```
+
+Ver [ESTRUCTURA.md](docs/ESTRUCTURA.md) para más detalles.
+
+## Instalación Rápida
+
+```bash
+# Con Conda (recomendado)
+conda env create -f environment.yml
+conda activate ml-env
+
+# Con pip
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Ver [GUIA_INICIO.md](docs/GUIA_INICIO.md) para instrucciones detalladas.
 
 ## Requisitos previos
 
@@ -71,8 +104,32 @@ Este proyecto incluye un conjunto curado de paquetes para trabajar con modelos d
 
 Ajusta la lista según tus necesidades específicas o agrega librerías adicionales en el archivo `requirements.txt`.
 
-## Próximos pasos sugeridos
+## Comandos Útiles
 
-- Ejecutar notebooks de prueba o scripts existentes en tu proyecto.
-- Configurar un repositorio de control de versiones (`git init`) para registrar cambios.
-- Añadir scripts de automatización (por ejemplo, `Makefile` o `.env`) si tus workflows lo requieren.
+```bash
+make help       # Ver todos los comandos
+make install    # Instalar dependencias
+make jupyter    # Iniciar Jupyter Lab
+make format     # Formatear código
+make clean      # Limpiar archivos temporales
+```
+
+## Primeros Pasos
+
+1. Instala las dependencias (ver arriba)
+2. Abre `notebooks/01_exploracion_datos.ipynb` en Jupyter
+3. Coloca tus datos en `data/raw/`
+4. Empieza a experimentar
+
+## Documentación
+
+- [Guía de Inicio](docs/GUIA_INICIO.md) - Tutorial completo
+- [Estructura del Proyecto](docs/ESTRUCTURA.md) - Organización detallada
+
+## Autor
+
+Rodolfo San Martin
+
+## Licencia
+
+Este proyecto es para uso académico (Tesis).
